@@ -1,0 +1,40 @@
+.menu{
+    flex: 1;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu ul {
+    list-style: none;
+    text-align: center;
+}
+.menu li {
+    margin: 20px 0;
+}
+.menu a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s ease;
+}
+.menu a:hover{
+    color: blue;
+}
+.main{
+    flex: 3;
+    padding: 40px;
+    background-color: aliceblue;
+    overflow-y: auto;
+}
+.contenedorbody{
+    height: 100vh;
+    display: flex;  
+}
+
+.img01{
+    height: 100px;
+    width: 100px;
+    justify-content: center;
+}
